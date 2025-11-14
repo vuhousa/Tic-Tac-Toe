@@ -1,0 +1,5 @@
+{
+  "name": "React Tic-Tac-Toe Game",
+  "description": "A classic Tic-Tac-Toe (XO) game built with React, TypeScript, and Tailwind CSS. Play against another player or a simple AI opponent. Features a clean, modern, and responsive design.",
+  "requestFramePermissions": []
+}
